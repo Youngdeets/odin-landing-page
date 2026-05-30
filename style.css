@@ -1,0 +1,73 @@
+/* Universal */
+* {
+
+}
+
+body {
+}
+
+/* Header section */
+
+header { 
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 200px;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    gap: 15px;
+}
+/* Main */
+
+section { 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* box1*/
+
+.box1 {
+    display: flex;
+    flex-direction: row;
+}
+
+button {
+    border-radius: 5px;
+    padding: 7px 20px;
+    border: 1px solid;
+    width: 90px;
+    color: white
+}
+
+.button-one {
+    background-color: rgb(59, 113, 240);
+}
+
+.button-two {
+    background-color: rgb(59, 113, 240);
+    border: 1px solid white;
+}
+
+.box1 {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.box4 {
+    display: flex;
+    
+}
+
+/* Footer */
+
+footer { 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
